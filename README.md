@@ -43,7 +43,7 @@ DuckPilot is powered by [Groq](https://groq.com), providing fast AI responses.
 
 ## Quick start
 
-## 0. Download DuckPilot
+## Download DuckPilot
 
 
 [![Download for Linux](https://img.shields.io/badge/Download%20for-Linux-FCC624?style=flat&logo=linux&logoColor=black)](https://github.com/amrhasanain/duckpilot/releases/download/v2.0.0/duckpilot-linux-x64.zip)
